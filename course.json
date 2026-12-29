@@ -1,0 +1,174 @@
+{
+  "version": 2,
+  "code": "TDB 102",
+  "slug": "tdb-102",
+  "repo": "TDB-102-Turk-Dili-II",
+  "title": "Türk Dili II",
+  "program": "cse",
+  "year": 1,
+  "lead": "Cümleyi ögelerine ayır, anlatım bozukluklarını düzelt ve okuduğun bir metni gerekçeleriyle değerlendir.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=zarflar"
+  },
+  "parts": [
+    {
+      "title": "Vize",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "zarflar",
+          "title": "Zarflar ve kelime grupları",
+          "file": "lessons/zarflar.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "cumle",
+          "title": "Cümlenin ögeleri ve türleri",
+          "file": "lessons/cumle.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "konusma",
+          "title": "Hazırlıklı ve hazırlıksız konuşma",
+          "file": "lessons/konusma.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "anlatim",
+          "title": "Anlatım biçimleri ve düşünceyi geliştirme",
+          "file": "lessons/anlatim.html",
+          "min": 9
+        }
+      ]
+    },
+    {
+      "title": "Final",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "turler",
+          "title": "Yazılı kompozisyon türleri",
+          "file": "lessons/turler.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "duzeltme",
+          "title": "Anlatım bozukluklarını giderme",
+          "file": "lessons/duzeltme.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "inceleme",
+          "title": "Bilimsel yazı, eleştirel okuma ve retorik",
+          "file": "lessons/inceleme.html",
+          "min": 9
+        }
+      ]
+    },
+    {
+      "title": "Tekrar",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Soru bankası"
+        }
+      ]
+    }
+  ],
+  "questions": "exams/questions.json",
+  "resources": [
+    {
+      "group": "Belgeler",
+      "file": "resources/ders-bilgi-formu.pdf",
+      "title": "Ders bilgi formu"
+    },
+    {
+      "group": "Belgeler",
+      "file": "resources/notes/tum-notlar.pdf",
+      "title": "Toplu ders notları"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-01.pdf",
+      "title": "1. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-02.pdf",
+      "title": "2. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-03.pdf",
+      "title": "3. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-04.pdf",
+      "title": "4. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-05.pdf",
+      "title": "5. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-06.pdf",
+      "title": "6. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-07.pdf",
+      "title": "7. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-08.pdf",
+      "title": "8. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-09.pdf",
+      "title": "9. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-10.pdf",
+      "title": "10. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-11.pdf",
+      "title": "11. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-12.pdf",
+      "title": "12. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-13.pdf",
+      "title": "13. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-14.pdf",
+      "title": "14. hafta ders notu"
+    },
+    {
+      "group": "AKUZEM",
+      "file": "resources/notes/hafta-15.pdf",
+      "title": "15. hafta ders notu"
+    }
+  ]
+}

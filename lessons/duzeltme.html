@@ -1,0 +1,50 @@
+<header class="lesson-head">
+<span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/TDB-102-Turk-Dili-II/blob/main/resources/notes/hafta-10.pdf">10. hafta PDF</a> · <a href="https://github.com/AkdenizOS/TDB-102-Turk-Dili-II/blob/main/resources/notes/hafta-11.pdf">11. hafta PDF</a>
+<h1>Anlatım bozukluklarını giderme</h1>
+<p class="lead">“Toplantı yaklaşık tam iki saat sürdü.” Süreyi ölçtük mü, tahmin mi ettik?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="duzeltme-1" data-min="3">
+<h2>Anlamı sına</h2>
+<div class="box box--intuition">Duruluk (conciseness) için bir sözcüğü çıkarıp anlam kaybı olup olmadığına bak. Çelişkide ise hangi bilginin korunacağına karar ver.</div>
+<div class="box box--example">“Geri iade etti” ifadesinde iade zaten geri vermeyi içerir. Süre örneğinde ölçüm varsa “tam”, tahmin varsa “yaklaşık” kalır.</div>
+<div id="duzeltme-adim"></div>
+</section>
+<section class="lsec" id="duzeltme-2" data-min="3">
+<h2>Yüklemleri ayır</h2>
+<div class="box box--rule">“Arkadaşını gördü ve selam verdi.” İki yargıyı ayrı yaz. Kimi gördü? Arkadaşını. Kime selam verdi? Arkadaşına.</div>
+<div class="box box--example">“Arkadaşını gördü ve ona selam verdi.” İkinci yüklemin gerektirdiği yönelme ekini zamir taşır.</div>
+<div class="quiz" id="tdb102-duzeltme-q1">
+<p class="quiz__q">“Kesinlikle belki gelir.” Sorun nedir?</p>
+<button class="quiz__opt">Nesne eksikliği<span class="why">Gelmek nesne istemez.</span></button>
+<button class="quiz__opt" data-correct>Çelişki<span class="why">Kesinlik ve olasılık çatışır.</span></button>
+</div>
+</section>
+<section class="lsec" id="duzeltme-3" data-min="3">
+<h2>Belirsizliği gider</h2>
+<div class="box box--rule">“Onun kardeşini aradım” sözünde bağlamda iki kişi varsa ad kullan. Açıklık, okurun aynı göndermeyi kurabilmesine bağlıdır.</div>
+<div class="box box--trap">“Ali, Deniz’e onun dosyasını verdi.” Dosya Ali’ye aitse “Ali kendi dosyasını Deniz’e verdi” yaz. Sahibi bilinmiyorsa düzeltmeden önce sor.</div>
+<div class="quiz" id="tdb102-duzeltme-q2">
+<p class="quiz__q">“Bu kararı oy birliğiyle hep birlikte aldık.” Hangi bölüm çıkarılabilir?</p>
+<button class="quiz__opt" data-correct>Hep birlikte<span class="why">Oy birliği ortak kararı zaten bildirir.</span></button>
+<button class="quiz__opt">Bu kararı<span class="why">Neyin alındığı bilgisi kaybolur.</span></button>
+</div>
+</section>
+</article>
+<script>
+(() => {
+  const units = [["Toplantı", "Neyin süresini ölçüyoruz?"], ["yaklaşık", "Tahmin bildirir."], ["tam", "Kesinlik bildirir. Tahmin yapıyorsan bu sözcüğü çıkar."], ["iki saat sürdü.", "Ölçüm kesinse yaklaşık sözünü çıkar."]];
+  Lab.stepper(document.getElementById("duzeltme-adim"), {
+    title: "Cümleyi parça parça incele",
+    frames: units.map(([, caption]) => ({ caption })),
+    render(frame, index, stage) {
+      stage.replaceChildren(...units.map(([text], i) => {
+        const word = document.createElement(i === index ? "strong" : "span");
+        word.textContent = text + " ";
+        if (i === index) word.style.color = "var(--accent)";
+        return word;
+      }));
+    }
+  });
+})();
+</script>

@@ -1,0 +1,481 @@
+{
+  "version": 2,
+  "sources": {
+    "tdb-2": "TDB 2 · Sınav fotoğrafları",
+    "notlar": "AKUZEM Türk Dili II ders notları"
+  },
+  "papers": [
+    {
+      "id": "tdb-2",
+      "title": "TDB 2 · Sınav fotoğrafları",
+      "file": "exams/archive/tdb-2.pdf",
+      "exam": "other",
+      "note": "59 sayfa. Dönem ve sınav türü doğrulanamadı."
+    }
+  ],
+  "groups": [
+    {
+      "id": "arsiv",
+      "title": "Sınav fotoğraflarından",
+      "note": "Yanıtlar ders notlarına göre hazırlanmıştır."
+    },
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar",
+      "exam": "practice"
+    }
+  ],
+  "topics": [
+    {
+      "id": "zarflar",
+      "title": "Zarflar ve kelime grupları",
+      "lesson": "zarflar"
+    },
+    {
+      "id": "cumle",
+      "title": "Cümlenin ögeleri ve türleri",
+      "lesson": "cumle"
+    },
+    {
+      "id": "konusma",
+      "title": "Hazırlıklı ve hazırlıksız konuşma",
+      "lesson": "konusma"
+    },
+    {
+      "id": "anlatim",
+      "title": "Anlatım biçimleri ve düşünceyi geliştirme",
+      "lesson": "anlatim"
+    },
+    {
+      "id": "turler",
+      "title": "Yazılı kompozisyon türleri",
+      "lesson": "turler"
+    },
+    {
+      "id": "duzeltme",
+      "title": "Anlatım bozukluklarını giderme",
+      "lesson": "duzeltme"
+    },
+    {
+      "id": "inceleme",
+      "title": "Bilimsel yazı, eleştirel okuma ve retorik",
+      "lesson": "inceleme"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tdb-p41-q12",
+      "type": "mcq",
+      "group": "arsiv",
+      "topics": [
+        "cumle"
+      ],
+      "number": "12",
+      "paper": "exams/archive/tdb-2.pdf#page=41",
+      "ref": "TDB 2 · s. 41 · Soru 12",
+      "stem": "“Dil, her gün konuşulmak suretiyle işlenir.” cümlesinin ögelerini sırayla veren dizi hangisidir?",
+      "options": [
+        "özne- dolaylı tümleç- yüklem",
+        "özne-zarf-belirsiz nesne-yüklem",
+        "özne- zarf-dolaylı tümleç-yüklem",
+        "özne- zarf- yüklem",
+        "özne- zarf- belirli nesne-yüklem"
+      ],
+      "answer": 3,
+      "why": "Dil özne, her gün konuşulmak suretiyle zarf tümleci, işlenir yüklemdir.",
+      "sources": [
+        "tdb-2"
+      ]
+    },
+    {
+      "id": "tdb-p47-q14",
+      "type": "mcq",
+      "group": "arsiv",
+      "topics": [
+        "konusma"
+      ],
+      "number": "14",
+      "paper": "exams/archive/tdb-2.pdf#page=47",
+      "ref": "TDB 2 · s. 47 · Soru 14",
+      "stem": "Aşağıdakilerden hangisi hazırlıklı konuşma türlerinden değildir?",
+      "options": [
+        "Nutuk",
+        "Sempozyum (Bilgi şöleni)",
+        "Konferans",
+        "Münazara",
+        "Deneme"
+      ],
+      "answer": 4,
+      "why": "Deneme yazılı düşünce türüdür.",
+      "sources": [
+        "tdb-2"
+      ]
+    },
+    {
+      "id": "tdb-p49-q16",
+      "type": "mcq",
+      "group": "arsiv",
+      "topics": [
+        "cumle"
+      ],
+      "number": "16",
+      "paper": "exams/archive/tdb-2.pdf#page=49",
+      "ref": "TDB 2 · s. 49 · Soru 16",
+      "stem": "“Okula araba ile geldim.” “ile” sözcüğü aşağıdaki cümlelerin hangisinde bu cümledekiyle aynı görevdedir?",
+      "options": [
+        "Kitaplar ile yetiştirdim kendimi.",
+        "Konya ile Antalya birbirine hiç benzemez.",
+        "Çocuklar ile yaşlılar yan yanaydı.",
+        "Aşk ile nefret bir arada bulunmaz.",
+        "Tarık Buğra ile Ahmet Kabaklı’yı severek okudum."
+      ],
+      "answer": 0,
+      "why": "Araba ile ve kitaplar ile araç bildirir. Diğer seçeneklerde ile iki adı bağlar.",
+      "sources": [
+        "tdb-2"
+      ]
+    },
+    {
+      "id": "tdb-p52-q2",
+      "type": "mcq",
+      "group": "arsiv",
+      "topics": [
+        "turler"
+      ],
+      "number": "2",
+      "paper": "exams/archive/tdb-2.pdf#page=52",
+      "ref": "TDB 2 · s. 52 · Soru 2",
+      "stem": "“Tanınmış kişilerin hayatını, eserlerini, devrini ve tesirini tanıtmak amacıyla yazılmış yazılara ............ denir.” Düşüncenin akışına göre, boş bırakılan yere aşağıdakilerden hangisinin getirilmesi uygundur?",
+      "options": [
+        "Bibliyografya",
+        "Günlük",
+        "Hatıra",
+        "Hikâye",
+        "Biyografi"
+      ],
+      "answer": 4,
+      "why": "Biyografi kişinin yaşamını ve eserlerini ele alır. Bibliyografya kaynak listesidir.",
+      "sources": [
+        "tdb-2"
+      ]
+    },
+    {
+      "id": "tdb-p53-q4",
+      "type": "mcq",
+      "group": "arsiv",
+      "topics": [
+        "zarflar"
+      ],
+      "number": "4",
+      "paper": "exams/archive/tdb-2.pdf#page=53",
+      "ref": "TDB 2 · s. 53 · Soru 4",
+      "stem": "Aşağıdaki cümlelerin hangisinde ikileme, kuruluşu bakımından ötekilerden farklıdır?",
+      "options": [
+        "İşlediği suçtan dolayı babasından köşe bucak kaçıyordu.",
+        "Dersi boş olan sınıftan ses seda gelmiyordu.",
+        "Salondakileri büyük küçük demeden azarlıyordu.",
+        "Adamın evsiz olduğunu kılık kıyafetinden anladım.",
+        "Heybetini gören de onu güçlü kuvvetli biri sanır."
+      ],
+      "answer": 2,
+      "why": "Büyük ve küçük karşıt anlamlıdır. Diğer ikilemeler yakın veya eş anlamlı sözcüklerle kurulur.",
+      "sources": [
+        "tdb-2"
+      ]
+    },
+    {
+      "id": "alistirma-zarflar-1",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "zarflar"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "“Dün epey yoruldum.” Miktar zarfı hangisi?",
+      "options": [
+        "Epey",
+        "Dün",
+        "Yoruldum"
+      ],
+      "answer": 0,
+      "why": "Yorulmanın derecesini epey bildirir.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-zarflar-2",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "zarflar"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Hangisi belirtili isim tamlamasıdır?",
+      "options": [
+        "Taş yol",
+        "Yolun sonu",
+        "Uzun yol"
+      ],
+      "answer": 1,
+      "why": "Yolun ilgi, sonu iyelik eki taşır.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-cumle-1",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "cumle"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "“Çocuklar bahçede top oynadı.” Özne hangisi?",
+      "options": [
+        "Bahçede",
+        "Top",
+        "Çocuklar"
+      ],
+      "answer": 2,
+      "why": "Oynayan kişiler çocuklardır.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-cumle-2",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "cumle"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Hangisi olumsuz bir isim cümlesidir?",
+      "options": [
+        "Oda sıcak değildi.",
+        "Oda ısınmadı.",
+        "Oda sıcaktı."
+      ],
+      "answer": 0,
+      "why": "Sıcak sıfatına değil ile olumsuzluk katılır.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-konusma-1",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "konusma"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Başkan yönetiminde uzmanlar sohbet havasında görüş bildiriyor. Tür nedir?",
+      "options": [
+        "Nutuk",
+        "Panel",
+        "Münazara"
+      ],
+      "answer": 1,
+      "why": "Uzmanların karşılıklı konuşması panelin ayırt edici özelliğidir.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-konusma-2",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "konusma"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Sunum süresinin yeterli olup olmadığını nasıl sınarsın?",
+      "options": [
+        "Başlığı uzatarak",
+        "Kaynakları sayarak",
+        "Prova sırasında süre tutarak"
+      ],
+      "answer": 2,
+      "why": "Prova konuşma hızını ve geçiş sürelerini hesaba katar.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-anlatim-1",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "anlatim"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "“Bu yol ötekinden daha kısa.” Hangi yöntem kullanılmış?",
+      "options": [
+        "Karşılaştırma",
+        "Tanımlama",
+        "Tanık gösterme"
+      ],
+      "answer": 0,
+      "why": "İki yol uzunluk bakımından ölçülür.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-anlatim-2",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "anlatim"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Hangi cümle olay akışını ilerletir?",
+      "options": [
+        "Duvar yüksekti.",
+        "Çocuk duvarı aşıp kaçtı.",
+        "Taşlar pürüzlüydü."
+      ],
+      "answer": 1,
+      "why": "Aşma ve kaçma art arda gerçekleşir.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-turler-1",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "turler"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Hayvanlar üzerinden açgözlülük eleştirilip ders veriliyor. Tür nedir?",
+      "options": [
+        "Günlük",
+        "Biyografi",
+        "Fabl"
+      ],
+      "answer": 2,
+      "why": "Hayvanların temsil ettiği davranış üzerinden öğüt verilir.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-turler-2",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "turler"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Kişisel düşüncelerin serbestçe işlendiği yazı hangisidir?",
+      "options": [
+        "Deneme",
+        "Tutanak",
+        "Dilekçe"
+      ],
+      "answer": 0,
+      "why": "Deneme kişisel yorumun gelişimini izler.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-duzeltme-1",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "duzeltme"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "“Öğretmenini gördü ve ... teşekkür etti.” Boşluğa ne gelir?",
+      "options": [
+        "Onu",
+        "Ona",
+        "Ondan"
+      ],
+      "answer": 1,
+      "why": "Teşekkür etmek yönelme eki ister.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-duzeltme-2",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "duzeltme"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Hangi sözde gereksiz tekrar vardır?",
+      "options": [
+        "Sessizce çıktı",
+        "Erken uyandı",
+        "Yeniden tekrarladı"
+      ],
+      "answer": 2,
+      "why": "Bağlamda ek bir yineleme yoksa tekrarlamak yeniden yapmayı içerir.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-inceleme-1",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "inceleme"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Makalenin künyesinde hangisi yer alır?",
+      "options": [
+        "Yazar adı",
+        "Okurun itirazı",
+        "Sunum provası"
+      ],
+      "answer": 0,
+      "why": "Künye eseri tanımlayan yayın bilgilerini içerir.",
+      "sources": [
+        "notlar"
+      ]
+    },
+    {
+      "id": "alistirma-inceleme-2",
+      "group": "alistirma",
+      "type": "mcq",
+      "topics": [
+        "inceleme"
+      ],
+      "exam": "practice",
+      "ref": "Alıştırma · TDB 102 slaytları",
+      "stem": "Tek sınıftaki sonuçları üniversiteye genellerken ne sorgulanır?",
+      "options": [
+        "Başlığın uzunluğu",
+        "Örneklemin temsil gücü",
+        "Yazı tipi"
+      ],
+      "answer": 1,
+      "why": "İncelenen sınıf bütün öğrencilerin özelliklerini taşımayabilir.",
+      "sources": [
+        "notlar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<header class="lesson-head">
+<span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/TDB-102-Turk-Dili-II/blob/main/resources/notes/hafta-03.pdf">3. hafta PDF</a> · <a href="https://github.com/AkdenizOS/TDB-102-Turk-Dili-II/blob/main/resources/notes/hafta-04.pdf">4. hafta PDF</a>
+<h1>Cümlenin ögeleri ve türleri</h1>
+<p class="lead">“Ece dün defteri buldu.” Defteri başa alınca bulan kişi değişir mi?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="cumle-1" data-min="3">
+<h2>Yüklemden başla</h2>
+<div class="box box--intuition">Yüklem (predicate) yargıyı taşır. Yargıyı bulduktan sonra işi yapanı ve işten etkileneni ayrı sorularla ara.</div>
+<div class="box box--example">“Defteri dün Ece buldu.” Kim buldu? Ece. Neyi buldu? Defteri. Yer değişse de belirtme eki nesneyi tanımayı sağlar.</div>
+<div id="cumle-adim"></div>
+</section>
+<section class="lsec" id="cumle-2" data-min="3">
+<h2>Öbekleri koru</h2>
+<div class="box box--rule">“Ece eski ders defterini rafa koydu.” Neyi koydu sorusuna üç sözcük birlikte yanıt verir. “Rafa” ise nereye sorusuyla ayrılır.</div>
+<div class="box box--example">“Defter aldı” sözünde nesne belirtisizdir. “Defteri aldı” sözünde aynı ad belirtme ekiyle belirli bir nesneye işaret eder.</div>
+<div class="quiz" id="tdb102-cumle-q1">
+<p class="quiz__q">“Ali kitabı masaya bıraktı.” Yer tamlayıcısı hangisi?</p>
+<button class="quiz__opt">Kitabı<span class="why">Neyi sorusuna yanıt verir.</span></button>
+<button class="quiz__opt" data-correct>Masaya<span class="why">Bırakma eyleminin yöneldiği yeri belirtir.</span></button>
+</div>
+</section>
+<section class="lsec" id="cumle-3" data-min="3">
+<h2>Türleri ayrı ölç</h2>
+<div class="box box--rule">Önce yüklemin fiil mi isim mi olduğunu, sonra yerini, ardından yargının olumlu olup olmadığını belirle.</div>
+<div class="box box--trap">“Sessizdi sınıf.” Yüklem başta olduğu için devrik, bir nitelik bildirdiği için isim cümlesidir. Geçmiş zaman eki tek başına fiil kanıtı sayılmaz.</div>
+<div class="quiz" id="tdb102-cumle-q2">
+<p class="quiz__q">“Geldi bahar.” Dizilişi nasıldır?</p>
+<button class="quiz__opt" data-correct>Devrik<span class="why">Yüklem özneden önce gelir.</span></button>
+<button class="quiz__opt">Kurallı<span class="why">Yüklem sonda yer almıyor.</span></button>
+</div>
+<div data-exam-ref="tdb-p41-q12"></div>
+<div data-exam-ref="tdb-p49-q16"></div>
+</section>
+</article>
+<script>
+(() => {
+  const units = [["Ece", "Kim buldu? Özne."], ["dün", "Ne zaman buldu? Zarf tümleci."], ["defteri", "Neyi buldu? Belirtili nesne."], ["buldu.", "Yargıyı taşıyan yüklem."]];
+  Lab.stepper(document.getElementById("cumle-adim"), {
+    title: "Cümleyi parça parça incele",
+    frames: units.map(([, caption]) => ({ caption })),
+    render(frame, index, stage) {
+      stage.replaceChildren(...units.map(([text], i) => {
+        const word = document.createElement(i === index ? "strong" : "span");
+        word.textContent = text + " ";
+        if (i === index) word.style.color = "var(--accent)";
+        return word;
+      }));
+    }
+  });
+})();
+</script>
